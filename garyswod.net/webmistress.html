@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Caretaker's Office</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <link rel="stylesheet" href="/styles/wmt.css?v1" />
+    <link rel="stylesheet" href="/styles/nav.css" />
+    <link rel="stylesheet" href="/fonts/fonts.css?v1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div>
+      <h1
+        style="background-color: gainsboro; text-align: center; font-size: 48px; font-family: 'Day_Roman';"
+      >
+        Caretaker's Office
+      </h1>
+      <nav tabindex="1">
+        <a href="/index.html">index</a>
+
+        <a href="/webmistress.html" title="TW for garishly ugly colours!!"
+          >webmt</a
+        >
+
+        <a href="/gallery">photo</a>
+        <a href="/interests.html">likes</a>
+        <a href="/ocs.html">uhocs</a>
+        <a href="/blog.html">bench</a>
+        <a href="/links.html">links</a>
+        <a href="https://garyswod.atabook.org/">gbook</a>
+      </nav>
+      <main id="content">
+        <img
+          src="/images/practically-pixels.png"
+          style="float: right; margin-top: 5px; margin-right: 5px; image-rendering: pixelated"
+          alt="A drawing of my persona, Fiona.
+        She has glasses and cyan-to-black ombre hair, and is leaning over a brown border frame thingamajig."
+        />
+        <br style="display: block;" />
+        <p id="intro">
+          ✯ esther/gary ⋆
+          <abbr
+            title="“If you'd like to make a call, please hang up and try again”/“If you need help, hang up and then dial your oooooooperator!”"
+          >
+            "iyltmacphuataiynhhuatdyo"
+          </abbr>
+          ⋆ infp ⋆ black british ⋆ 3teen ✯
+        </p>
+        <p>
+          Alright, enough of the aesthetic rentry spiel. My handly-namy thing
+          is, as I have already mentioned, Esther (my middle name) or Gary (a
+          generally goofy one). I go by <i>@teddypolar(238)</i> on various
+          corners of the web. I am nearsighted and wear glasses. I am, uh,
+          <a href="https://en.wikipedia.org/wiki/Yoruba_people"
+            >a
+            <i style="font-family: Papyrus; Brush Script MT"
+              >jollofmuncher.</i
+            ></a
+          >
+          I am a Brit as well, hailing from the East, and I currently cannot
+          change this. I love my family and I strongly like the Internet. I am
+          neutral towards my schooling. I hate wars and conflict and injustice,
+          but I fear that people think I am actually lying and I am all of those
+          horrible things because that seems the thing to happen. Sometimes I
+          laugh, often when the thing I am laughing at is in a conversation I'm
+          in. Sometimes I cry, and when I cry, I <em>really</em> cry. And
+          <em>sometimes</em>, when no one's looking, I escape my lonely +
+          annoying reality of a classroom and hide in a bathroom stall. I say
+          all of this because only one person from my school is reading
+          this.<img
+            src="/images/alisha-duck.gif"
+            alt="A vanity pixel duck, suggested by one of my classmates."
+          />
+          I haven't had a proper friendship for nearly a year now. If I died,
+          everyone there would forget me. That reminds me.
+          <a href="https://www.imood.com/users/teddypolar"
+            ><img
+              src="https://moods.imood.com/display/uname-teddypolar/fg-191970/bg-FFFAF0/imood.gif"
+              alt="The current mood of teddypolar at www.imood.com"
+              style="display: block;"
+              border="0"
+          /></a>
+        </p>
+      </main>
+      <div id="statuscafe">
+        <div id="statuscafe-username"></div>
+        <div id="statuscafe-content"></div>
+      </div>
+      <script
+        src="https://status.cafe/current-status.js?name=garyswod"
+        defer
+      ></script>
+    </div>
+    <script
+      src="https://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"
+      type="text/javascript"
+    ></script>
+
+    <script>
+      var lastfmJsonURL = {
+          baseURL: "https://ws.audioscrobbler.com/2.0/?method=user.getrecenttracks&user=",
+          // Your Last.fm Username
+          user: "teddypolar238",
+          // Your API key
+          api_key: "63a71c182c6f6be042d914a55b93db4a",
+          additional: "&format=json&limit=1"
+      };
+
+      // Function to shorten long track titles
+      function shortenString(str, length) {
+        if (str.length > length) {
+          let shortenedStr = str.substring(0, length - 3);
+          shortenedStr = shortenedStr.substr(0, Math.min(shortenedStr.length, shortenedStr.lastIndexOf(" ")));
+          return shortenedStr + '...';
+        } else {
+          return str;
+        }
+      }
+
+      // Construct JSON URL
+      var lastfmData = function () {
+          $.ajax({
+      		  type: "GET",
+      		  url:
+      			lastfmJsonURL.baseURL +
+      			lastfmJsonURL.user +
+      			"&api_key=" +
+      			lastfmJsonURL.api_key +
+      			lastfmJsonURL.additional,
+      		  dataType: "json",
+
+      	success: function (data) {
+      	// Reset info (prevents old info from persisting when current entries are blank)
+      	$("#tracktitle").html("");
+      	$("#trackartist").html("");
+      	$("div#playstatus").html("");
+
+          // Check if 'nowplaying' exists in Last.fm JSON
+          if (data.recenttracks.track[0]["@attr"] && data.recenttracks.track[0]["@attr"].nowplaying === "true") {
+      		// Show LIVE badge instead of date & time when nowplaying exists
+      		var playStatusHtml = "<span style='display:block; background-image: linear-gradient(to top right,#800000,red); color:#ccc; width:32px; font-weight:bold; line-height:12px; font-size:12px; padding:2px; margin-top:2px; border-radius: 0 12px 12px 0; margin-left:-10px;'>LIVE</span>";
+      	} else {
+              // Pull timestamp from Last.fm JSON
+              var dateString = data.recenttracks.track[0].date['#text'];
+              // Format timestamp to be human readable
+              var date = new Date(dateString);
+              date.setHours(date.getHours() - 4); // adjust Last.FM time to Eastern
+              var currentDate = new Date();
+              var timeDiff = Math.floor((currentDate - date) / (1000 * 60 * 60 * 24));
+              var formattedTime = date.toLocaleTimeString('en-US', { hour: 'numeric', minute: 'numeric', hour12: true }).replace(/ /g, '').toLowerCase();
+              let formattedDate;
+              if (timeDiff < 1 && currentDate.getDate() === date.getDate()) {
+              	formattedDate = 'Today';
+              } else if (timeDiff < 2 && currentDate.getDate() !== date.getDate()) {
+              	formattedDate = 'Yesterday';
+              } else if (timeDiff <= 7) {
+              	formattedDate = date.toLocaleDateString('en-US', { weekday: 'long' });
+              } else if (timeDiff <= 14) {
+              	formattedDate = 'Last ' + date.toLocaleDateString('en-US', { weekday: 'long' });
+              } else {
+              	formattedDate = date.toLocaleDateString('en-US', {
+              		month: 'long',
+              		day: 'numeric',
+              		...(date.getDate() > 3 && date.getDate() < 21 && { day: 'numeric' + 'th' }),
+              		...(date.getDate() % 10 === 1 && { day: 'numeric' + 'st' }),
+              		...(date.getDate() % 10 === 2 && { day: 'numeric' + 'nd' }),
+              		...(date.getDate() % 10 === 3 && { day: 'numeric' + 'rd' }),
+              	});
+              }
+      		// Create timestamp string for widget
+      		var playStatusHtml = 'Played ' + formattedDate + ' @ ' + formattedTime;
+      	}
+
+      	// Pull remaining track info from Last.fm JSON
+      	var trackLink = data.recenttracks.track[0].url;
+      	var coverArt = data.recenttracks.track[0].image[2]["#text"];
+      	var trackFormatted = shortenString(data.recenttracks.track[0].name,70);
+      	var artistFormatted = data.recenttracks.track[0].artist["#text"];
+      	var albumFormatted = data.recenttracks.track[0].album["#text"];
+
+      	// START *** missing coverart & URLs for podcasts ***
+      	if (artistFormatted == "Rumble Pack") {
+      	coverArt = "https://i.ytimg.com/pl_c/PLoI1xI8mdMOhhTMwUJGDAzTp_iIJN6TOt/studio_square_thumbnail.jpg?sqp=CKS4x7wG-oaymwEICOADEOADSFqi85f_AwYI_PqatQY=&rs=AOn4CLCuObjKgXTY11aGxZEDw9GPjCntQA";
+      	trackLink = "https://m.youtube.com/playlist?list=PLoI1xI8mdMOhhTMwUJGDAzTp_iIJN6TOt";
+      	}
+
+      	if (artistFormatted == "Brad & Will Made a Tech Pod.") {
+      	coverArt = "https://is2-ssl.mzstatic.com/image/thumb/Podcasts113/v4/b2/6c/2b/b26c2b0e-078d-1c3f-7bc1-516ffb0d3873/mza_7993470612435752699.jpg/400x400bb.jpg";
+      	trackLink = "https://techpod.content.town/";
+      	}
+
+      	if (artistFormatted == "The Nextlander Podcast") {
+      	coverArt = "https://assets.libsyn.com/secure/content/104904350/?height=200&width=200";
+      	trackLink = "https://podcasts.apple.com/us/podcast/the-nextlander-podcast/id1570737028";
+      	}
+      	// END *** missing coverart & URLs for podcasts ***
+
+      	// Update html with most recent info from Last.fm
+      	$("img#trackart").attr("src", coverArt);
+      	$("a#trackart").attr("href", trackLink);
+      	$("div#tracktitle").html(trackFormatted);
+      	$("div#trackartist").html(artistFormatted);
+      	$("div#playstatus").html(playStatusHtml);
+
+      	}, // End of AJAX success function
+
+      	error: function () {  // Show error message if Last.fm is down or wrong Last.fm username/API entered
+      		console.log("Error fetching Last.fm data.");
+      		const ErrorCoverartURL="https://4.bp.blogspot.com/-AXYpAfwRnKY/XDejdGyWmnI/AAAAAAAAdmI/Cfi-2VRGvYsrq_8z8qVR8KEA0JkqfbMVwCK4BGAYYCw/s90/rhinokick.jpg";
+      		$("img#trackart").attr("src", ErrorCoverartURL);
+      		$("a#trackart").attr("href", "#");
+      		$("div#tracktitle").html("Silence?");
+      		$("div#trackartist").html("(something is broken...)");
+      		$("div#playstatus").html("");
+      	}
+
+          });
+
+        }
+
+      // Call the function to fetch & populate initial Last.fm dataset
+      lastfmData();
+
+      // Refresh every 30 seconds
+      setInterval(lastfmData, 30 * 1000);
+    </script>
+
+    <div id="music-ting">
+    <div id="lastfmcontainer">
+      <div style="display:inline-block; width:100px; float:left;">
+        <a href="#" id="trackart"
+          ><img decoding="async" id="trackart" src="#" style="width:100%;"
+        /></a>
+      </div>
+      <div
+        style="display:inline-block; width:180px; float:left; padding-left:10px;"
+      >
+        <div
+          id="tracktitle"
+          style="font-size:0.95em; line-height:1em; margin-bottom:5px;"
+        ></div>
+        <div
+          id="trackartist"
+          style="font-size:0.8em; line-height:1em; margin-bottom:5px; padding-top:5px;"
+        ></div>
+        <div
+          id="playstatus"
+          style="font-size:0.8em; line-height:1em; margin-bottom:5px; padding-top:5px;"
+        ></div>
+      </div>
+    </div></div>
+    <div id="app"></div>
+    <script src="https://unpkg.com/webamp"></script>
+    <script>
+            new Webamp({
+                initialTracks: [{
+                    metaData: {
+                        artist: "Lemon Demon",
+                        title: "Telekinesis",
+                    },
+
+                    url: "/audio/telekinesis.mp3",
+                },
+
+                {
+                    metaData: {
+                        artist: "Lemon Demon",
+                        title: "The Only House That's Not On Fire (Yet)"
+                },
+                    url: "/audio/notonfire.mp3"
+                },
+
+                {
+                    metaData: {
+                        artist: "Lemon Demon",
+                        title: "Fancy Pants Manifesto"
+                    },
+
+                    url: "/audio/fancyPants.mp3",
+                },
+
+                {
+                    metaData: {
+                        artist: "Helen Love",
+                        title: "Better Set Your Phasers To Stun"
+                    },
+
+                    url: "/audio/phasers.mp3",
+                },
+
+                {
+                    metaData: {
+                        artist: "Renard",
+                        title: "HAPPY RAVE! ^_^"
+                    },
+
+                    url: "/audio/happyRave.flac",
+
+                },
+
+                {
+                    metaData: {
+                        artist: "They Might Be Giants",
+                        title: "I've Got A Fang"
+                    },
+
+                    url: "/audio/igaf.mp3",
+
+                }],
+      //Add your own skins below, or choose one of the ones here!!!
+                initialSkin: {
+                    url:
+                 //"/audio/Asuka_in_Red.wsz"
+                 //"/audio/Sketch_by_Ryu.wsz"
+                // "/audio/m-pulse.wsz"
+                 //"/audio/The-Cherry.wsz"
+                 "/audio/Gloss.wsz"
+                },}).renderWhenReady(app);
+    </script>
+  </body>
+</html>

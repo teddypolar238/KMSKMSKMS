@@ -1,0 +1,86 @@
+body {
+  background-color: floralwhite;
+  color: midnightblue;
+  font-family: Day Roman;
+}
+
+.nglit {
+  background-color: #2f3238;
+  color: #c2c7cb;
+  font-family: sans-serif;
+  color-scheme: dark;
+}
+
+.nglit a {
+  color: #ffcc00;
+}
+
+.nglit a:visited {
+  color: #ffcc00;
+}
+
+.nglit a:active {
+  color: #b47101;
+}
+
+.darkmode {
+  background-color: midnightblue;
+  color: floralwhite;
+  color-scheme: dark;
+}
+
+.propaganda {
+  background-color: white;
+  color: black;
+  font-family: Sans-Serif;
+}
+
+.propaganda a {
+  color: blue;
+}
+
+h1 {
+  text-align: center;
+}
+
+h2 {
+  text-align: center;
+}
+
+a {
+  color: skyblue;
+}
+
+a:hover {
+  text-decoration-style: wavy;
+}
+
+a:visited {
+  color: steelblue;
+}
+
+ul {
+  list-style-type: disc;
+}
+
+.goff {
+  font-family: MS Gothic;
+}
+
+.center {
+  text-align: center;
+}
+
+.spoiler-text {
+  background: black;
+  color: transparent;
+  cursor: help;
+  user-select: none;
+  transition:
+    background 0.3s ease 0.2s,
+    color 0.2s ease 0.25s;
+}
+
+#theme {
+  text-align: center;
+}

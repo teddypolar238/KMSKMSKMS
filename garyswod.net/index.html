@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gary's Wod</title>
+    <link rel="icon" type="image/x-icon" href="/favicon.ico?v1" />
+    <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico?v1" />
+    <!--link rel="stylesheet" href="styles/style.css?v2" /-->
+    <link rel="stylesheet" href="fonts/fonts.css?v1" />
+    <link rel="stylesheet" href="styles/style.css" />
+    <link rel="stylesheet" href="styles/nav.css" />
+    <meta property="og:title" content="Gary's Wod" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://garyswod.net/" />
+    <meta
+      property="og:image"
+      content="https://garyswod.net/static/assets/cookiebox.png?new"
+    />
+    <meta
+      property="og:description"
+      content="A teen girl's forest/park internet thing."
+    />
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta name="twitter:creator" content="@gary@imsilly.fyi" />
+    <link rel="stylesheet" href="https://ultrakill.nekoweb.org/onionring.css" />
+    <link rel="me" href="https://imsilly.fyi/@gary" />
+    <link rel="me" href="https://blahaj.zone/@gary" />
+    <script>
+      function nekoTime() {window.location.replace("https://nekoweb.org/")}
+    </script>
+    <script src="/scripts/randumb.js"></script>
+  </head>
+  <body>
+    <!--script>
+      var library = {
+      	"Light Theme" : "/styles/style.css",
+      	"Dark Theme" : "/styles/dark.css",
+      	"Fool" : "/styles/fool.css",
+      	"Atlas" : "atlas.css",
+      };
+      window.themes.initialize(library);
+      window.themes.set("Light Theme");
+    </script-->
+    <script>
+      let domain = "garyswod.net"; // <<<--- Insert your domain here!
+
+      (async () => {
+        try {
+          const request = await fetch(`https://nekoweb.org/api/site/info/garyswod.net`,);
+          const json = await request.json();
+
+          const updated = new Date(json.updated_at).toLocaleDateString(); // Formats Last Updated text
+          const created = new Date(json.created_at).toLocaleDateString(); // Formats Creation Date text
+
+          if (document.getElementById("created")) document.getElementById("created").innerHTML = `Created on the ${created}. <em>As in the 9th November.<em/>`;
+          if (document.getElementById("updated")) document.getElementById("updated").innerHTML = `Last ispection was the ${updated}. What can I say, people live here!`;
+          if (document.getElementById("visitors")) document.getElementById("visitors").innerHTML = `${json.views} visits since then. I'll let you in on a little secret: using this website is like touching grass, and your brainrot gets sucked through the roots and comes to me. I'm, like, your personal web Hina Kagiyama!!!`;
+          if (document.getElementById("followers")) document.getElementById("followers").innerHTML = `As well as this, there are ${json.followers} esteemed parkgoers. Thank you all so much!!`;
+        } catch (error) {
+          console.error(error);
+          // If you wish to insert some fallback here, you may do so!
+        }
+      })();
+    </script>
+    <dialog open>
+      <h1>Just a heads up…</h1>
+      <a href="https://www.mabsland.com/Adoption.html" target="_blank"
+        ><img
+          src="http://www.mabsland.com/Pandas/Censor_14b.gif"
+          alt="This website is 14+ – hold on, don't touch that dial!!!"
+      /></a>
+      <p>
+        The 14+ is just a precaution. If you're not scared of a few swears,
+        you'll be fine. Some of the media I consume is most definitely mature
+        though (eg Wacky Lesbian Hour, Mindless Self Indulgence). The blog is
+        just rip-roaring-ready to get heavy in subject matter, but I am
+        literally to lazy to vent. As I will mention time and time again, I am
+        British and discriminately proud. In other words, I am not a TERF.
+      </p>
+      <!--img
+        src="images/jimmyjim.jpg"
+        alt="Jimmy Urine with fake blood lining his receding hairline, wearing a loose tie and holding a cake cutting/holding thingamajig."
+        style="width: 50%; height: auto;"
+      /-->
+      <!--video width="250" height="250" controls>
+        <source src="/images/lesliedit.mp4" type="video/mp4" alt="A ridiculous(ly tuff) edit of Leslie from Wacky Lesbian Hour."/>
+        14+!!
+      </video-->
+      <p><em>Enjoy!</em></p>
+      <form method="dialog">
+        <button id="ok">OK</button>
+      </form>
+      <form method="dialog">
+        <button onclick="nekoTime()" id="eurgh">Eurgh</button>
+      </form>
+    </dialog>
+    <div class="container">
+      <header>
+        <h1 class="header">Gary's Wod<sup>2.6 — Suggestions edition</sup></h1>
+      </header>
+      <nav tabindex="1">
+        <a href="/index.html">index</a>
+
+        <a href="/webmistress.html" title="TW for garishly ugly colours!!"
+          >webmt</a
+        >
+
+        <a href="/gallery">photo</a>
+        <a href="/interests.html">likes</a>
+        <a href="/ocs.html">uhocs</a>
+        <a href="/blog.html">bench</a>
+        <a href="/links.html">links</a>
+        <a href="https://garyswod.atabook.org/">gbook</a>
+      </nav>
+      <div id="content">
+        <marquee
+          onclick="randomise()"
+          onmouseover="this.stop();"
+          onmouseout="this.start();"
+        >
+          Is there really a Falco death laser?
+        </marquee>
+        <noscript> Is there really a Falco death laser? </noscript>
+        <main class="thisthing">
+          <p id="intro">
+            <strong
+              >Hello and welcome to the <i>Wod!</i><br />
+              I'm Esther, but you can, as always, call me <i>Gary</i>.</strong
+            >
+          </p>
+          <br />
+          As you may know, this website began as a more customisable version of
+          the site now known as
+          <a href="https://garyswod.straw.page">Gary's Wod <i>1.0!</i></a
+          >It was originally made for a whole host of reasons – to learn a new
+          skill, to rip off my sister, who was learning said new skill first, to
+          have a bit more creative freedom than on my previous website, etc.
+          etc. It quickly became a passion project though, and I don't think a
+          single week of my life goes by where I don't edit it. This
+          <em>may</em> sound obsessive, but a lot of the adults in my life call
+          it a sort of coping mechanism, so it's alright, probably. I don't like
+          writing about the odds and ends of my life,
+          <a href="/blog">but it is my duty as a webmaster to do so.</a> I like
+          a lot of stuff,
+          <a href="/interests">but I can't write about them for my life!</a> I
+          also like
+          <a href="/links.html"> other websites.</a>
+          <center>
+            <iframe
+              src="https://nekoweb.org/frame/follow"
+              frameborder="0"
+              width="170"
+              height="28"
+            ></iframe>
+          </center>
+        </main>
+        <section>
+          <details>
+            <summary>Quiz answers!!</summary>
+            <a
+              href="https://theotaku.com/quizzes/view/4126/which_madoka_magica_girl_r_u_%3F"
+              ><img
+                src="http://www.theotaku.com/guru_results/4126_sayaka_miki.jpg"
+                alt="which madoka magica girl r u ?"
+            /></a>
+            <a href="http://www.nerdtests.com/ft_weird.php?im">
+              <img
+                src="http://www.nerdtests.com/thetester/images/php/wq.php?val=8288"
+                alt="What is your weird quotient? Click to find out!"
+              />
+            </a>
+            <a href="https://swiftyshq.neocities.org/fun/quiz/box"
+              ><img
+                src="https://swiftyshq.neocities.org/img/quiz/box/b2.png"
+                alt="a copy of Petz Catz 2 for the Wii"
+                title="well this is cool. you didnt even order this. you dont even have a wii? we'll make it work."
+            /></a>
+            <a
+              href="https://www.theotaku.com/quizzes/view/3586/what_element_of_harmony_are_you%3F"
+              ><img
+                src="http://www.theotaku.com/guru_results/3586_Loyalty.jpg"
+                alt="What Element Of Harmony Are You?" /></a
+            ><a
+              href="https://www.theotaku.com/quizzes/view/4097/what_dere_type_are_you%3F"
+              ><img
+                src="http://www.theotaku.com/guru_results/4097_Dandere.jpg"
+                alt="What Dere Type Are You?"
+            /></a>
+            <div
+              style="background-color: #000;color: #6c52ff;width: 400px;display: inline-block;
+            border: 1px solid;margin: 0 auto;font-family: 'Verdana';font-size: 11px;text-align:left;"
+            >
+              <div>
+                <img
+                  class="image"
+                  style="width: 25%;border: 1px solid"
+                  alt="Avril Lavinge"
+                  src="https://i.ibb.co/KsVkQ0v/avril.jpg"
+                />
+                <div>
+                  <h1 class="title">Avril Lavinge</h1>
+                  <p class="description">
+                    You're practical, with strong ideas about what's right and
+                    wrong. People might call you a 'poser' but they're just
+                    jealous because you're good at what you do. You've always
+                    been the 'cool girl', even if you haven't been trated like
+                    it. Keep standing up for what you believe in.
+                  </p>
+                </div>
+              </div>
+              <small>
+                <a href="https://hekate.neocities.org"
+                  >Want your own? Visit hekate.neocities.org!</a
+                >
+              </small>
+            </div>
+            <a href="http://cupped-expressions.net/cheese/quiz/" target="NEW"
+              ><img
+                src="/images/camembert03.gif"
+                border="0"
+                width="226"
+                height="93"
+                alt="I am camembert!" /></a
+            ><a
+              href="https://theotaku.com/quizzes/view/3750/which_alpha_female_troll_are_you%3F"
+              ><img
+                border="0"
+                src="http://www.theotaku.com/guru_results/3750_Nepeta_Leijon.jpg"
+                alt="Which Alpha Female Troll Are You?"
+            /></a>
+            <a href="https://ddnikki.nekoweb.org/quiz/chara"
+              ><img
+                src="https://ddnikki.nekoweb.org/images/quiz/mai.png"
+                title="You're bubbly and upbeat. Your positivity cheers up most, and though you're emotional, you can pick yourself back up quickly."
+            /></a>
+
+            <img
+              src="https://web.archive.org/web/20021221124546im_/http://gaz.nu/radiohead/stanley.gif"
+            /><br />
+            Take the
+            <a
+              href="https://web.archive.org/web/20021221124546/http://gaz.nu/radiohead"
+              >Radiohead Collective Member Test.</a
+            >
+            <br />
+          </details>
+        </section>
+
+        <section>
+          <details>
+            <summary>Widgets I Stole</summary>
+            <p>
+              Beat time 4 beat poetz:
+              <span id="swatchClock" style="font-family: Day Roman;">@000</span>
+            </p>
+            <script
+              defer
+              src="https://melonking.net/scripts/swatchTime.js"
+            ></script>
+            <p id="created"></p>
+            <p id="visitors"></p>
+            <p id="updated"></p>
+            <p id="followers"></p>
+          </details>
+        </section>
+        <!--<form method="post" action="https://poll.pollcode.com/74814982">-->
+        <!--form method="post" action="https://poll.pollcode.com/59282767"-->
+      </div>
+      <!--div class="popup" onclick="winTalk()"-->
+      <div style="text-align: center;" id="buttons">
+        <iframe
+          width="200"
+          height="200"
+          style="border:none"
+          src="https://rubybulbs.net/neko.html"
+        ></iframe>
+        <br />
+        <a href="text/buttcode.txt">
+          <img
+            src="/images/butt/8831.gif"
+            style="image-rendering: pixelated"
+            title="I guess you could call this the button house ehehe"
+            alt="2,728 pixels of pure recognition. My button!"
+        /></a>
+        <a href="https://nekoweb.org/">
+          <img
+            src="https://nekoweb.org/assets/buttons/button11.gif"
+            title="I am a willing — yet latrant — member of the internet cat revolution. Button by milkyway.moe."
+        /></a>
+
+        <a href="https://drfred.nekoweb.org/" target="_blank"
+          ><img
+            src="/images/butt/button-drfred.png"
+            style="image-rendering: pixelated"
+            alt="Dr. Fred's button."
+            title="Enter the FredZone!!!"
+        /></a>
+        <!--a href="https://zziz.nekoweb.org/" target="_blank"
+          ><img
+            src="https://zziz.nekoweb.org/zzizbutton.gif"
+            title="why she ourple doe &#129315;" /></a
+        --><a href="https://kimberlygb.neocities.org" target="_blank"
+          ><img
+            src="https://kimberlygb.neocities.org/pics/button2.png"
+            alt="Kim's Blog" /></a
+        ><br />
+        <a href="https://joosh.nekoweb.org/" target="_blank">
+          <img
+            src="https://joosh.nekoweb.org/img/icon.gif"
+            style="width: 88px; image-rendering: pixelated;"
+            title="joooooooo
+    oooooooo
+    oooooooo
+    oooooooo
+    oooooooo
+    oooooooo
+    oooooooo
+    oooooooosh!!!!!!!!"
+        /></a>
+        <a href="https://joo.sh/journal/plasma/" target="_blank"
+          ><img
+            src="/images/butt/plasma1.gif"
+            style="width: 88px; image-rendering: pixelated;"
+            title="this is the fancy plasma nifesto — button by the amazing rice.place!!"
+        /></a>
+        <a href="https://pizzacatdelights.nekoweb.org/" target="_blank"
+          ><img
+            src="images/butt/peetsa.png"
+            alt="Pizzacat Delights"
+            title="Oh goody a Hello Kitty button"
+        /></a>
+        <a href="https://rubybulbs.net/" target="_blank"
+          ><img
+            src="/images/butt/rubes.png"
+            style="image-rendering: pixelated"
+            title="Erm, Holland 1945? :D" /></a
+        ><br />
+        <a href="https://demgoze.nekoweb.org/" target="_blank"
+          ><img
+            style="image-rendering: pixelated"
+            src="/images/butt/demgoze-button.png"
+            title="digital piracy goes hard 🔥🔥"
+        /></a>
+        <a
+          href="https://web.archive.org/web/19981212022207/http://weirdal.com/"
+          target="_blank"
+          ><img
+            src="/images/butt/uhf.png"
+            style="image-rendering: pixelated"
+            title="There's still a little place…"
+        /></a>
+        <!--a href="https://astracelestine.nekoweb.org"
+          ><img
+            src="https://astracelestine.nekoweb.org/img/shit.png"
+            style="image-rendering: pixelated"
+            title="new astraCelestine button before GTA VI is crazy...(💜)"
+        /></a-->
+        <a href="https://cuchuflinsi.top/" target="_blank"
+          ><img src="https://placehold.co/88x31"
+        /></a>
+        <a href="https://acidicalchemist.nekoweb.org"
+          ><img
+            src="/images/butt/thisdbetterbe8831.png"
+            style="width:88px; image-rendering:pixelated;"
+            title="sugarforbrains.neocities.com??? Who the hell's that?" /></a
+        ><br />
+        <a href="https://ddnikki.nekoweb.org" title="DDNikki"
+          ><img
+            src="https://ddnikki.nekoweb.org/images/nikkibutton.gif"
+            alt="DDNikki"
+            title="Because why wouldn't you?"
+        /></a>
+        <img
+          src="/images/butt/nothxhaz.jpg"
+          style="width:88px; height: 31px; image-rendering:pixelated;"
+          alt="No Harry Potter here, folx!!"
+        /><img
+          src="https://garyswod.nekoweb.org/images/butt/GENIUS.gif"
+          alt="Gary's Wod was made directly in the Nekoweb IDE, making the webmistress look like a stupid idiot moron dummy."
+          style="image-rendering: pixelated; margin-left: 5px;"
+          title="THE PAGEVIEWS ARE LIES"
+        />
+        <a href="http://www.newgrounds.com/">
+          <img
+            src="/images/butt/ng-please.gif"
+            title="Trapezoid! WLH! Albuquerque! They choose you! And! I! Don't! Know! Anymore to… c'est…"
+        /></a>
+        <br />
+        <!-- alt attributes maybe -->
+        <!--label for="themes"></label>
+        <select name="themes" id="themes">
+          <option value="/styles/style.css">Default</option>
+          <option value="/styles/dark.css">Dark</option>
+          <option value="/styles/fool.css">Nooooooooooooormal</option>
+        </select-->
+      </div>
+      <!-- FCWL START  
+      <div id="FCWL">
+        <script src="https://beaus-silly-folder.nekoweb.org/my-webrings/FCWL/onionring-variables.js"></script>
+        <script src="https://beaus-silly-folder.nekoweb.org/my-webrings/FCWL/widgets/uk.js"></script>
+      </div>
+       FCWL END-->
+      <!--img
+        src="https://count.getloli.com/@counter?name=counter&theme=green&padding=7&offset=0&align=center&scale=1&pixelated=1&darkmode=auto"
+        alt="counter"
+      /-->
+      <footer class="april2">
+        <p
+          xmlns:cc="http://creativecommons.org/ns#"
+          style="text-align: center; bottom: 0.5em; width: 100%; margin: 0; padding:
+      0;"
+          xmlns:dct="http://purl.org/dc/terms/"
+        >
+          Gary's Wod is licensed under
+          <a
+            href="https://creativecommons.org/licenses/by-sa/4.0/?ref=chooser-v1"
+            target="_blank"
+            rel="license noopener noreferrer"
+            style="display:inline-block;"
+            >CC BY-SA 4.0.<img
+              style="height:22px!important;margin-left:3px;vertical-align:text-bottom;"
+              src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1"
+              alt="" /><img
+              style="height:22px!important;margin-left:3px;vertical-align:text-bottom;"
+              src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1"
+              alt="" /><img
+              style="height:22px!important;margin-left:3px;vertical-align:text-bottom;"
+              src="https://mirrors.creativecommons.org/presskit/icons/sa.svg?ref=chooser-v1"
+              alt=""
+          /></a>
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>

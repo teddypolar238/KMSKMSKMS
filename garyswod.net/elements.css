@@ -1,0 +1,53 @@
+/* 
+    Don't use this file to edit your site style! Create a different CSS file for that.
+    This file defines how custom elements (like sitebox) will look like.
+    Setting CSS that breaks main nekoweb site on purpose is prohibited and may result in ban and site deletion! 
+*/
+
+/* Must start with ".site-box". Change how your website will appear on main nekoweb site: https://lune.dimden.dev/405a44b7e5.png */
+.site-box {
+  background-color: #734c08;
+  /*background-image: url("https://garyswod.nekoweb.org/garyswod.net/images/dithere%5Et.jpg");*/
+  background-size: 100% 100%;
+  font-size: 12px;
+  border: solid transparent 1px;
+  font-weight: bold;
+  font-family: Trebuchet MS;
+}
+.site-box .sitefeature {
+  background-image: url("https://nekoweb.org/static/assets/previewplaceholder.png");
+}
+
+.site-box .follow {
+  content: url("https://garyswod.net/garyswod.net/favicon.ico");
+}
+.site-box > a > p {
+  color: #012d18;
+}
+.site-box > a > span {
+  color: #e7eddc;
+}
+
+.follow {
+  text-align: center;
+  text-decoration: none;
+  border-style: dashed;
+  cursor: pointer;
+  background-color: lightgreen;
+  border-radius: 4px;
+  border-width: 2px;
+  border-color: midnightblue;
+  color: midnightblue;
+}
+
+.followed {
+  text-align: center;
+  text-decoration: none;
+  border-style: dashed;
+  cursor: pointer;
+  background-color: dimgrey;
+  border-radius: 4px;
+  border-width: 2px;
+  border-color: midnightblue;
+  color: midnightblue;
+}

@@ -1,0 +1,91 @@
+body {
+    background-image: url('/images/catback.png');
+}
+
+/* Style the tab */
+.tab {
+  overflow: hidden;
+  border: 1px solid #ccc;
+  background-color: #f1f1f1;
+}
+
+     nav a:hover {
+        text-decoration-style: wavy;
+      }
+
+     nav a:visited {
+        color: #336600;
+      }
+
+main {
+    margin-left: 135px;
+}
+
+/* Style the buttons that are used to open the tab content */
+.tab button {
+  background-color: inherit;
+  float: left;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 14px 16px;
+  transition: 0.3s;
+}
+
+/* Change background color of buttons on hover */
+.tab button:hover {
+  background-color: #ddd;
+}
+
+.tab button:focus {
+  background-color: #ddd;
+}
+
+/* Create an active/current tablink class */
+.tab button {
+  background-color: #ccc;
+}
+
+/* Style the tab content */
+.tabcontent {
+  display: none;
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  border-top: none;
+}
+
+#yap {
+    background-color: aliceblue;
+    font-family: Planet Estyle;
+    color: royalblue;
+    
+}
+
+#yap a {
+        color: olivedrab;
+    }
+    
+#yap a:visited {
+        color: darkolivegreen;
+    }
+
+#winnie {
+  background-color: floralwhite;
+  color: midnightblue;
+  font-family: Day Roman;
+}
+
+#winnie h2 {
+  font-family: One Starry Night;
+  font-size: 2em;
+}
+
+#gary {
+  background-color: forestgreen;
+  color: lemonchiffon;
+  font-family: Slingshot;
+}
+
+#gary h2 {
+    font-family: Less Than Three;
+}

@@ -1,0 +1,73 @@
+body {
+  background-color: cyan;
+  background-image: url("/images/1046.png");
+  font-family: Slingshot;
+}
+
+main {
+  background-color: chartreuse;
+  border-style: dotted;
+  border-color: forestgreen;
+  padding: 0 10px;
+}
+
+a {
+  color: darkviolet;
+}
+
+a:hover {
+  font-style: italic;
+}
+
+a:visited {
+  color: rebeccapurple;
+}
+
+nav a {
+  color: blue;
+}
+
+a:hover {
+  font-style: italic;
+}
+
+nav a:visited {
+  color: darkblue;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+u {
+  text-decoration: wavy underline;
+  text-decoration-thickness: 1px;
+}
+
+@media screen and (max-height: 450px) {
+nav {
+    padding-top: 15px;
+  }
+nav a {
+    font-size: 18px;
+  }
+}
+
+#statuscafe {
+  padding: 0.5em;
+  background-color: floralwhite;
+  border: 1px inset midnightblue;
+  margin-left: 160px;
+}
+#statuscafe-username {
+  margin-bottom: 0.5em;
+}
+#statuscafe-content {
+  margin: 0 1em 0.5em 1em;
+}
+
+#intro {
+  font-style: italic;
+  text-align: center;
+}

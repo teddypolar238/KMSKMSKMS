@@ -1,0 +1,169 @@
+/* external css wasnt working 
+                                                   emphasis on wasnt*/
+
+body {
+  background-color: #004d00;
+  /*lol
+  background-image: url(https://sadhost.neocities.org/images/tiles/trees.png);*/
+  /*background-image: url("/images/bgweeen.gif");*/
+  font-family: "Day Roman", Garamond, "Times New Roman", Times, serif;
+  max-width: 100%;
+  height: auto;
+  scrollbar-width: auto;
+  scrollbar-color: #fffaf0 #228b22;
+}
+
+h1 {
+  font-family: "Planet Estyle", "Slingshot", Trebuchet;
+}
+
+.thisthing {
+  overflow: auto;
+}
+
+header {
+  color: lightgreen;
+  background-color: midnightblue;
+  text-align: center;
+}
+
+footer {
+  color: deepskyblue;
+  background-color: midnightblue;
+  text-align: center;
+}
+
+main {
+  background-color: midnightblue;
+  color: deepskyblue;
+  font-size: 24px;
+}
+
+section {
+  margin-top: 10px;
+  color: deepskyblue;
+  background-color: midnightblue;
+}
+
+#buttons {
+  margin-top: 10px;
+}
+
+#meep {
+  display: flex;
+}
+
+/* Responsive layout - makes a one column layout instead of a two-column layout */
+@media (max-width: 800px) {
+  #meep {
+    flex-direction: column;
+  }
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: chartreuse;
+}
+
+a:hover {
+  text-decoration-style: wavy;
+}
+
+a:visited {
+  color: limegreen;
+}
+
+#intro {
+  text-align: center;
+}
+
+#ok {
+  text-align: center;
+  text-decoration: none;
+  border-style: dashed;
+  cursor: pointer;
+  background-color: forestgreen;
+  border-radius: 4px;
+  border-width: 2px;
+  border-color: floralwhite;
+  color: floralwhite;
+}
+
+#eurgh {
+  text-align: center;
+  text-decoration: none;
+  border-style: dashed;
+  cursor: pointer;
+  background-color: slategrey;
+  border-radius: 4px;
+  border-width: 2px;
+  border-color: floralwhite;
+  color: floralwhite;
+}
+
+#swod {
+  max-width: 12.5%;
+  height: auto;
+  position: fixed;
+  z-index: 1;
+  padding: 0 15px;
+  right: 10px;
+  bottom: 10px;
+}
+
+marquee {
+  border-width: 1px;
+  border-style: dashed;
+  border-color: deepskyblue;
+  background-color: midnightblue;
+  color: deepskyblue;
+}
+
+dialog {
+  text-align: center;
+  color: deepskyblue;
+  z-index: 2;
+  position: fixed;
+  background-color: midnightblue;
+  border-style: solid;
+  border-width: 0.5em;
+  border-color: darkgreen;
+  border-inline-color: forestgreen;
+  width: 75%;
+}
+
+dialog h1 {
+  color: lightgreen;
+  font-family: "Day Roman";
+}
+
+/* Chrome, Edge, and Safari */
+body::-webkit-scrollbar {
+  width: 16px;
+}
+
+body::-webkit-scrollbar-track {
+  background: #228b22;
+}
+
+#music-ting {
+  height: 100px;
+}
+
+body::-webkit-scrollbar-thumb {
+  background-color: #fffaf0;
+  border-radius: 10px;
+  border: 3px solid #ffffff;
+}
+
+@media screen and (max-width: 450px) {
+  #swod {
+    max-width: 37.5%;
+    height: auto;
+    right: 0;
+  }
+}

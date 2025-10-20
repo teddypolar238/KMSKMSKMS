@@ -1,0 +1,104 @@
+<html>
+  <head>
+    <link rel="stylesheet" href="wlh.css" />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+    <title>wlh by keithjohnstack</title>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <p>How did they ever reboot</p>
+        <h1>
+          <span class="wacky"
+            ><span style="color: #c70000">W</span
+            ><span style="color: #fbcd21">A</span
+            ><span style="color: #0dc50f">C</span
+            ><span style="color: #0569c8">K</span
+            ><span style="color: #c46894">Y</span></span
+          ><br />
+          <span class="bubble">LESBIAN HOUR?</span>
+        </h1>
+        <br/>
+        <audio controls>
+          <!--source src="horse.ogg" type="audio/ogg" /-->
+          <source src="/audio/endless.mp3" type="audio/mpeg" />
+          no
+          <a href="https://www.newgrounds.com/audio/listen/18731">handbag</a>
+          for you…
+        </audio><br/>
+        <span>by keef jawn staq</span>
+      </header>
+      <aside class="tab">
+        <center>
+          <h2>Wuh luh… <i>huh?</i></h2>
+        </center>
+        <cite>Wacky Lesbian Hour</cite>
+        is a <del>webcomic</del> <del>webseries</del>
+        <del>web<em>franchise</em></del> <em>thing about lesbos</em>
+        by
+        <a
+          href="https://keithstack.com"
+          title="HE CHANGED PROVIDERS??? :weep:"
+          style="font-style: italic"
+          >Keith J. Stack</a
+        >. It is also known as <cite>Leslie and Brianne</cite> due to its
+        protagonists:
+        <a class="tablinks" onclick="openLesbo(event, 'leslie')">Leslie Muto</a>
+        and
+        <a class="tablinks" onclick="openLesbo(event, 'brianne')"
+          >Brianne C&#x75;ntsc&#x75;ntsc&#x75;ntssh&#x69;tf&#x75;ckc&#x75;nts</a
+        >. As well as this, they have a cute widdle cat,
+        <a class="tablinks" onclick="openLesbo(event, 'threences')">Threences</a
+        >. These two lovely ladies do what webcomic protagonists normally do:
+        make jokes, comment on real-world events, play video games, et.c.
+        However, their special quirk is that they're lesbian…
+        <a class="tablinks" onclick="openLesbo(event, 'love')">for eachother</a
+        >.
+      </aside>
+      <main>
+        <div id="leslie" class="tabcontent">
+          <p>The blue-haired Twitter user.</p>
+        </div>
+        <div id="brianne" class="tabcontent"><p>The dumb gamer blonde.</p></div>
+        <div id="threences" class="tabcontent">
+          <p>The relationship-saving cat.</p>
+        </div>
+        <div id="love" class="tabcontent">
+          <h2>A Complete History of Lesbrianne</h2>
+          <p>
+            See these two comics.
+            <a
+              href="https://keithstack.neocities.org/wlh/mspaint%20033022%202.png"
+              ><sup>[1]</sup></a
+            > <a href="https://www.youtube.com/watch?v=kBVDgSeCqFk"
+              ><sup>[2]</sup></a
+            >
+          </p>
+        </div>
+      </main>
+      <section></section>
+    </div>
+    <script>
+              function openLesbo(evt, tabName) {
+        // Declare all variables
+        var i, tabcontent, tablinks;
+
+        // Get all elements with class="tabcontent" and hide them
+        tabcontent = document.getElementsByClassName("tabcontent");
+        for (i = 0; i < tabcontent.length; i++) {
+          tabcontent[i].style.display = "none";
+        }
+
+        // Get all elements with class="tablinks" and remove the class "active"
+        tablinks = document.getElementsByClassName("tablinks");
+        for (i = 0; i < tablinks.length; i++) {
+          tablinks[i].className = tablinks[i].className.replace(" active", "");
+        }
+
+        // Show the current tab, and add an "active" class to the link that opened the tab
+        document.getElementById(tabName).style.display = "block";
+        evt.currentTarget.className += " active";
+      }
+    </script>
+  </body>
+</html>

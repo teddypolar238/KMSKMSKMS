@@ -1,0 +1,64 @@
+body {
+    background-image: url('lesbotile.png');
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 0.5fr 1.5fr 1fr;
+  gap: 0px 0px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    "header header header"
+    "links stuff stuff"
+    "fanstuff fanstuff fanstuff";
+  
+}
+
+header {
+  grid-area: header;
+  text-align: center;
+}
+
+aside {
+  grid-area: links;
+}
+
+main {
+  grid-area: stuff;
+  margin-left: 10%;
+}
+
+section {
+  grid-area: fanstuff;
+}
+
+.tabcontent {
+  display: none;
+}
+
+.wacky {
+  font-family: Lucyville;
+}
+
+.bubble {
+  font-family: Bubble;
+}
+
+header p {
+  margin: 0;
+}
+
+h1 {
+  font-size: 5.625em;
+  background-color: white;
+  display: inline;
+}
+
+p {
+  font-family: sans-serif;
+}
+
+.tablinks {
+    text-decoration: underline dotted;
+}

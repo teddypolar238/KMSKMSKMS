@@ -1,0 +1,167 @@
+<!doctype html>
+<html>
+  <head>
+    <script src="/scripts/jquery-3.7.1.min.js?v1"></script>
+    <title>The Gallery</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <link rel="stylesheet" href="/lightbox/lightbox.css?v1" />
+    <link rel="stylesheet" href="/fonts/fonts.css?v2" />
+    <link rel="stylesheet" href="/styles/nav.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+                      body {background-image: url('/images/tiles/grass.png');}
+
+                      h1 {
+                         text-align: center;
+                         font-family: Day Roman;
+                         color: aliceBlue;
+                      }
+
+                      nav {
+                  width: 130px;
+                  position: fixed;
+                  z-index: 1;
+                  left: 10px;
+                  background: floralwhite;
+                  overflow-x: hidden;
+                  padding: 8px 0;
+                }
+
+                ul {
+                  list-style-type: none;
+                  margin: 0;
+                  text-align: center;
+                  padding: 0;
+                }
+
+                #lbox img {
+                    height: 8em;
+                    width: auto;
+                    loading: lazy;
+                }
+
+                                #gary {
+            width: auto;
+            max-height: 37.5%;
+            z-index: 1;
+            /*padding: 0 1em;*/
+            bottom: 10px;
+            left: 0px;
+            position: fixed;
+          }
+
+      }
+
+      /* Show the tooltip text when you mouse over the tooltip container */
+      .tooltip:hover .tooltiptext {
+        visibility: visible;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>The Gallery</h1>
+    <nav tabindex="1">
+      <a href="/index.html">index</a>
+
+      <a href="/webmistress.html" title="TW for garishly ugly colours!!"
+        >webmt</a
+      >
+
+      <a href="/gallery">photo</a>
+      <a href="/interests.html">likes</a>
+      <a href="/ocs.html">uhocs</a>
+      <a href="/blog.html">bench</a>
+      <a href="/links.html">links</a>
+      <a href="https://garyswod.atabook.org/">gbook</a>
+    </nav>
+    <div style="margin-left: 135px; image-rendering: pixelated;" id="lbox">
+        <!--Remember to add alt text!!-->
+      <a
+        href="images/art/jack-a-loser.png"
+        data-lightbox="pesk"
+        data-title="Jack Allard – lead singer of the Pescatories."
+        ><img src="images/art/jack-a-loser.png"
+      /></a>
+      <a 
+      href="images/art/ally.png" 
+      data-lightbox="pesk"
+      data-title="Almas Marchant, dummer of the Pescatories. (Methinks I'll draw new art for her.)"
+        ><img src="images/art/ally.png"
+      /></a>
+      <a 
+      href="images/art/my_son.png" 
+      data-lightbox="pesk"
+        ><img src="images/art/my_son.png"
+      /></a>
+      <a href="images/art/janne1.png" data-lightbox="pesk"
+        ><img src="images/art/janne1.png"
+      /></a>
+      <a href="images/art/janne2.png" data-lightbox="pesk"
+        ><img src="images/art/janne2.png"
+      /></a>
+      <a href="images/art/not-actually-that-bad.webp" data-lightbox="pesk"
+        ><img src="images/art/not-actually-that-bad.webp"
+      /></a>
+      <a href="images/art/alb-tan.webp" data-lightbox="ng"
+        ><img src="images/art/alb-tan.webp"
+      /></a>
+      <a href="images/nikki-trade.png" data-lightbox="ng"
+        ><img src="images/nikki-trade.png"
+      /></a>
+      <a href="images/oncemore.png" data-lightbox="ng"
+        ><img src="images/oncemore.png"
+      /></a>
+      <a href="/images/art/himnher.jpg" data-lightbox="placehold"
+        ><img src="/images/art/himnher.jpg"
+      /></a>
+      <a href="/images/art/threences.webp" data-lightbox="placehold"
+        ><img src="/images/art/threences.webp"
+      /></a>
+      <a href="https://placehold.co/400x600" data-lightbox="placehold"
+        ><img src="https://placehold.co/400x600"
+      /></a>
+      <a href="https://placehold.co/400x600" data-lightbox="placehold"
+        ><img src="https://placehold.co/400x600"
+      /></a>
+      <a href="https://placehold.co/400x600" data-lightbox="placehold"
+        ><img src="https://placehold.co/400x600"
+      /></a>
+      <a href="https://placehold.co/400x600" data-lightbox="placehold"
+        ><img src="https://placehold.co/400x600"
+      /></a>
+      <a href="https://placehold.co/400x600" data-lightbox="placehold"
+        ><img src="https://placehold.co/400x600"
+      /></a>
+      <a href="https://placehold.co/400x600" data-lightbox="placehold"
+        ><img src="https://placehold.co/400x600"
+      /></a>
+      <a href="https://placehold.co/400x600" data-lightbox="placehold"
+        ><img src="https://placehold.co/400x600"
+      /></a>
+      <a href="https://placehold.co/400x600" data-lightbox="placehold"
+        ><img src="https://placehold.co/400x600"
+      /></a>
+      <a href="https://placehold.co/400x600" data-lightbox="placehold"
+        ><img src="https://placehold.co/400x600"
+      /></a>
+      <a href="https://placehold.co/400x600" data-lightbox="placehold"
+        ><img src="https://placehold.co/400x600"
+      /></a>
+      <a href="https://placehold.co/400x600" data-lightbox="placehold"
+        ><img src="https://placehold.co/400x600"
+      /></a>
+      <a href="https://placehold.co/400x600" data-lightbox="placehold"
+        ><img src="https://placehold.co/400x600"
+      /></a>
+      <a href="https://placehold.co/400x600" data-lightbox="placehold"
+        ><img src="https://placehold.co/400x600"
+      /></a>
+      <a href="https://placehold.co/400x600" data-lightbox="placehold"
+        ><img src="https://placehold.co/400x600"
+      /></a>
+    </div>
+
+    <img src="images/art/gary.png" id="gary" />
+    <script src="/lightbox/lightbox.js?v1"></script>
+  </body>
+</html>

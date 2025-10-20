@@ -1,0 +1,3 @@
+#Paste into website button section. Hotlink and all'at.
+<a href="https://garyswod.net/" target="_blank"><img src="https://garyswod.net/images/butt/8831.gif" style="image-rendering: pixelated" title="Say something about me/the website here! (Preferably funny.)"></a>
+#“Haha, butt-code.” — Gary, 2024

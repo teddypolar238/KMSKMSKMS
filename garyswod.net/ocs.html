@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/styles/ocs.css?v2" />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+    <link rel="stylesheet" href="styles/nav.css" />
+    <title>Hello, Wod!</title>
+  </head>
+  <body>
+    <nav tabindex="1">
+      <a href="/index.html">index</a>
+
+      <a href="/webmistress.html" title="TW for garishly ugly colours!!"
+        >webmt</a
+      >
+
+      <a href="/gallery">photo</a>
+      <a href="/interests.html">likes</a>
+      <a href="/ocs.html">uhocs</a>
+      <a href="/blog.html">bench</a>
+      <a href="/links.html">links</a>
+      <a href="https://garyswod.atabook.org/">gbook</a>
+    </nav>
+    <main>
+      <aside class="tab">
+        <button
+          class="tablinks"
+          onclick="openChara(event, 'yap')"
+          id="defaultOpen"
+        >
+          Intro
+        </button>
+        <button class="tablinks" onclick="openChara(event, 'winnie')">
+          Winnie
+        </button>
+        <button class="tablinks" onclick="openChara(event, 'gary')">
+          Gary
+        </button>
+        <button class="tablinks" onclick="openChara(event, 'larry')">
+          Larry
+        </button>
+        <button class="tablinks" onclick="openChara(event, 'ricky')">
+          Ricky
+        </button>
+      </aside>
+      <section id="yap" class="tabcontent">
+        <h1>Hello and welcome to the <i>Fionaverse!!</i></h1>
+        <p>
+          AKA, my ocs w/ their own fully-customisable character pages,
+          <a href="https://youtu.be/nVo6ef4y3i8?si=Vk8YJBnktAgrROL2&amp;t=48"
+            >and stuff.</a
+          >
+          Click the taps to, y'know, find out about them…
+          <a href="https://youtu.be/nVo6ef4y3i8?si=Vk8YJBnktAgrROL2&amp;t=48"
+            >and stuff.</a
+          >
+        </p>
+      </section>
+      <section id="winnie" class="tabcontent">
+        <h1>Alwine "Winnie" Micedarme</h1>
+        <h2>born 12-02-2002</h2>
+        <p>
+          The Anglo-German, papyrokinetic, nezumimi half of the park ranger
+          team. She was born to a deaf mum and the only hearing member of a deaf
+          family of
+          <span title="Read or Die powers, y'know">papyrokinetics</span>. Thanks
+          to this, as well as another incident in an <i>Underground</i> station,
+          she was subject to a stressful and abusive series of experiments
+          during her childhood, the frequency of which exponetially increased
+          until she was 17, just before the pandemic. These gave her more
+          control of her powers but blursed her with mouse features. This may
+          have <i>also</i> given her a caffeine dependency in her later years.
+        </p>
+        <p>
+          Another definite consequence of this was her going to
+          <i>St. Herzeloyde's High School for Pernicious Youths</i>, a sort of
+          private school for teenaged
+          <abbr title="weapons of mass destruction">WMDs</abbr>. This is where
+          she met Gibflammus "Gary" Padtzuner, some guy with ties to an alien
+          mafia, and a love for situation comedy. And that's where it all
+          started. Gary's "doesn't talk to anyone" thing drew her to him
+          (platonically, though they dated for a bit in Year 10) but his cool
+          attitude and infallible optimism kept them together.
+        </p>
+      </section>
+      <section id="gary" class="tabcontent">
+        <h1>Gary FitzSimmons</h1>
+        <h2>born ~06-04-2002</h2>
+        <p>
+          The slovenly, EM-spectrum-manipulating <i>alien</i> one. Real name
+          Gibflammus Padtzuner, he lived on Tetrilles for the first few years of
+          his life. He moved to Earth in 2007, after an incident with the
+          Tetrillian mafia. For his secondary educaton, he had to go to
+          <i>St. Herzeloyde's</i> since being a alien mobster's son with the
+          ability to control <em>any frequency</em> is, er, not good!
+        </p>
+        <p>
+          Meeting Winnie was, accotding to Gary, a pivotal moment in his life.
+          Before they met, Gary was a shy wreck, scarcely speaking, always
+          reading comics. Winnie was just a slightly traumatized lab mouse girl.
+          Her life would've been <em>fine</em> if they never met. His life? He
+          really doesn't want to know. They originally parted ways in year 11:
+          Gary went to Tetrilles for
+          <del>assisting in money laundering</del> "community service" while
+          Winnie got practically tortured in a laboratory.<br />
+          They met just before COVID in a wheat field under strange
+          circumstances. Now, they work as <a href="/">the</a>
+          <a href="/gallery">Wod's</a>
+          violation-fighting park ranger duo.
+        </p>
+      </section>
+    </main>
+    <script>
+              function openChara(evt, charaName) {
+        // Declare all variables
+        var i, tabcontent, tablinks;
+
+        // Get all elements with class="tabcontent" and hide them
+        tabcontent = document.getElementsByClassName("tabcontent");
+        for (i = 0; i < tabcontent.length; i++) {
+          tabcontent[i].style.display = "none";
+        }
+
+        // Get all elements with class="tablinks" and remove the class "active"
+        tablinks = document.getElementsByClassName("tablinks");
+        for (i = 0; i < tablinks.length; i++) {
+          tablinks[i].className = tablinks[i].className.replace(" active", "");
+        }
+
+        // Show the current tab, and add an "active" class to the button that opened the tab
+        document.getElementById(charaName).style.display = "block";
+        evt.currentTarget.className += " active";
+      }
+
+      // Get the element with id="defaultOpen" and click on it
+      document.getElementById("defaultOpen").click();
+    </script>
+  </body>
+</html>

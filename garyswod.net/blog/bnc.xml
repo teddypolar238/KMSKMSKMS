@@ -1,0 +1,235 @@
+<!--?xml-stylesheet type="text/css" href="feed.css"?-->
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>life is like a bag of lemon sherberts</title>
+        <description>Gary's Blog</description>
+        <link>https://garyswod.net/blog.html</link>
+        <atom:link href="https://garyswod.nekoweb.org/blog/bnc.xml" rel="self" type="application/rss+xml" />
+        <!--item><title></title><description></description><link></link><guid isPermaLink="false"></guid><pubDate></pubDate><style>.post-box {
+                    background-color: floralwhite;
+                    border-style: solid;
+                    border-width: 12px;
+                    border-color: forestgreen;
+                    border-inline-color: darkseagreen;
+                }
+                
+                .post-box .post-title {
+                    color: forestgreen;
+                    font-family: "Day Roman";</style></item-->
+        
+        <item>
+            <title>holy rushjob 😂✌🏾</title>
+            <description>What I got up to these past few days…</description>
+            <link>https://garyswod.net/blog/backytoodyschoody.html</link>
+            <guid isPermaLink="false">backytoodyschooly</guid>
+            <pubDate>Sat, 6 Sep 2025 22:45:00 BST</pubDate>
+            <style>.post-box {
+                    background-color: floralwhite;
+                    border-style: solid;
+                    border-width: 12px;
+                    border-color: forestgreen;
+                    border-inline-color: darkseagreen;
+                }
+                
+                .post-box .post-title {
+                    color: forestgreen;
+                    font-family: "Day Roman";</style>
+        </item>
+        
+        <item>
+            <title>User-Generated Blog Post as Propaganda for Sharkey Instance</title>
+            <description>I'm silly, FYI.</description>
+            <link>https://garyswod.net/blog/imsilly.html</link>
+            <guid isPermaLink="false">imsilly</guid>
+            <pubDate>Sat, 30 Aug 2025 12:00:00 BST</pubDate>
+            <style>.post-box {
+                    background-color: floralwhite;
+                    border-style: solid;
+                    border-width: 12px;
+                    border-color: forestgreen;
+                    border-inline-color: darkseagreen;
+                }
+                
+                .post-box .post-title {
+                    color: forestgreen;
+                    font-family: "Day Roman";</style>
+        </item>
+        
+        <item>
+            <title>The SECOND JUNE BLOG</title>
+            <description>SECOND blog FOR JUNE</description>
+            <link>https://garyswod.net/blog/JUNE.html</link>
+            <guid isPermaLink="false">JUNE</guid>
+            <pubDate>Fri, 11 Jun 2025 12:00:00 BST</pubDate>
+            <style>.post-box {
+                    background-color: floralwhite;
+                    border-style: solid;
+                    border-width: 12px;
+                    border-color: forestgreen;
+                    border-inline-color: darkseagreen;
+                }
+                
+                .post-box .post-title {
+                    color: forestgreen;
+                    font-family: "Day Roman";
+            </style>
+        </item>
+        
+        <item>
+            <title>Oh teh noes!</title>
+            <description>The Dorkest Day of Gary's Wod</description>
+            <link>https://garyswod.nekoweb.org/blog/ohtehnoes.html</link>
+            <guid isPermaLink="false">ohtehnoes</guid>
+            <pubDate>Thu, 12 Jun 2025 18:30:00 BST</pubDate>
+            <style>.post-box {
+                    background-color: floralwhite;
+                    border-style: solid;
+                    border-width: 12px;
+                    border-color: forestgreen;
+                    border-inline-color: darkseagreen;
+                }
+                
+                .post-box .post-title {
+                    color: forestgreen;
+                    font-family: "Day Roman";
+                    </style>
+        </item>
+        
+        <item>
+            <title>Pico Day</title>
+            <description>…Happy birthday, Thomas Fulp.</description>
+            <link>https://garyswod.nekoweb.org/blog/friday.html</link>
+            <guid isPermaLink="false">friday</guid>
+            <pubDate>Wed, 30 Apr 2025 21:00:00 GMT</pubDate>
+            <style>
+                .post-box {
+                    background-color: floralwhite;
+                    border-style: solid;
+                    border-width: 12px;
+                    border-color: forestgreen;
+                    border-inline-color: darkseagreen;
+                }
+                
+                .post-box .post-title {
+                    color: forestgreen;
+                    font-family: "Day Roman";
+                    
+                }</style>
+        </item>
+        
+        <item>
+            <title>Confessions of a Princess-Lass</title>
+            <description>Or: How a 20-Year-Old Webfranchise Turned Me Into A Raging
+        Himejoshi</description>
+            <link>https://garyswod.nekoweb.org/blog/yuriland.html</link>
+            <guid isPermaLink="false">yuriland</guid>
+            <pubDate>Mon, 24 Mar 2025 21:35:00 GMT</pubDate>
+            <style>
+                .post-box {
+                    background-color: floralwhite;
+                    border-style: solid;
+                    border-width: 12px;
+                    border-color: forestgreen;
+                    border-inline-color: darkseagreen;
+                }
+                
+                .post-box .post-title {
+                    color: forestgreen;
+                    font-family: "Day Roman";
+                    
+                }
+            </style>
+        </item>
+        
+        <item>
+            <title>Storytime!!</title>
+            <description>...Monday was fun.</description>
+            <link>https://garyswod.nekoweb.org/blog/monday.html</link>
+            <guid isPermaLink="false">monday</guid>
+            <pubDate>Sun, 09 Mar 2025 21:37:00 GMT</pubDate>
+            <style>
+                .post-box {
+                    background-color: floralwhite;
+                    border-style: solid;
+                    border-width: 12px;
+                    border-color: forestgreen;
+                    border-inline-color: darkseagreen;
+                }
+                
+                .post-box .post-title {
+                    color: forestgreen;
+                    font-family: "Day Roman";
+                    
+                }
+            </style>
+        </item>
+        
+        <item>
+            <title>If friendship is magic, these cats sure are magical.</title>
+            <description>Yo, shoutout the Nekoweb community</description>
+            <link>https://garyswod.nekoweb.org/blog/community.html</link>
+            <guid isPermaLink="false">community</guid>
+            <pubDate>Thu, 23 Jan 2025 08:30:00 GMT</pubDate>
+            <style>
+                .post-box {
+                    background-color: floralwhite;
+                    border-style: solid;
+                    border-width: 12px;
+                    border-color: forestgreen;
+                    border-inline-color: darkseagreen;
+                }
+                
+                .post-box .post-title {
+                    color: forestgreen;
+                    font-family: "Day Roman";
+                    
+                }
+            </style>
+        </item>
+        
+        <item>
+            <title>i DESPERATELY need Theo Dimas it's not even funny</title>
+            <description>I have a thing to say! </description>
+            <link>https://garyswod.nekoweb.org/blog/update-XP.html</link>
+            <guid isPermaLink="false">update-XP</guid>
+            <pubDate>Sun, 15 Dec 2024 19:03:40 GMT</pubDate>
+            <style>
+                .post-box {
+                    background-color: floralwhite;
+                    border-style: solid;
+                    border-width: 12px;
+                    border-color: forestgreen;
+                    border-inline-color: darkseagreen;
+                }
+                
+                .post-box .post-title {
+                    color: forestgreen;
+                    font-family: "Day Roman";
+                    
+                }
+            </style>
+        </item>
+        
+        <item>
+            <title>Oh goody, it worked.</title>
+            <description>BREAKING NEWS: girl finds out her mother enjoys music!!</description>
+            <link>https://garyswod.nekoweb.org/blog/testuhh.html</link>
+            <guid isPermaLink="false">testuhh</guid>
+            <pubDate>Mon, 25 Nov 2024 00:00:00 GMT</pubDate>
+            <style>
+                .post-box {
+                    background-color: floralwhite;
+                    border-style: solid;
+                    border-width: 12px;
+                    border-color: forestgreen;
+                    border-inline-color: darkseagreen;
+                }
+                
+                .post-box .post-title {
+                    color: forestgreen;
+                    font-family: "Day Roman";
+                }
+            </style>
+        </item>
+    </channel>
+</rss>

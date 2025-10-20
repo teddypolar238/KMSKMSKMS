@@ -1,0 +1,161 @@
+<!doctype html>
+<html>
+  <head>
+    <title>winamp winamp</title>
+    <link rel="stylesheet" href="/styles/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>winamp test</h1>
+      <p>blud found the secret page…</p>
+    </header>
+    <div id="app"></div>
+    <script src="https://unpkg.com/webamp"></script>
+    <script>
+      new Webamp({
+                initialTracks: [{
+                    metaData: {
+                        artist: "Lemon Demon",
+                        title: "Telekinesis",
+                    },
+
+                  // Be careful because mp3s use up a lot of space on your            account.
+                    url: "telekinesis.mp3",
+                },
+
+                /*{
+                    metaData: {
+                        artist: "Placeholder",
+                        title: "Placeholderine"
+                    },
+
+                    url: "disassoc.mp3",
+                },*/
+
+                {
+                    metaData: {
+                        artist: "Lemon Demon",
+                        title: "The Only House That's Not On Fire (Yet)"
+                },
+                    url: "notonfire.mp3"
+                },
+
+                {
+                    metaData: {
+                        artist: "Lemon Demon",
+                        title: "Fancy Pants Manifesto"
+                    },
+
+                    url: "fancyPants.mp3",
+                },
+
+                {
+                    metaData: {
+                        artist: "Mindless Self Indulgence",
+                        title: "Shut Me Up"
+                    },
+
+                    url: "shuddup.mp3",
+                },
+
+                {
+                    metaData: {
+                        artist: "Helen Love",
+                        title: "Better Set Your Phasers To Stun"
+                    },
+
+                    url: "phasers.mp3",
+                },
+
+                {
+                    metaData: {
+                        artist: "LHM",
+                        title: "Endless Handbag ('98 NG)"
+                    },
+
+                    url: "endless.mp3",
+                },
+
+                {
+                    metaData: {
+                        artist: "Renard",
+                        title: "HAPPY RAVE! ^_^"
+                    },
+
+                    url: "happyRave.flac",
+
+                },
+
+                {
+                    metaData: {
+                        artist: "Mindless Self Indulgence",
+                        title: "Clarissa"
+                    },
+
+                    url: "clarissa.mp3",
+                },
+
+                {
+                    metaData: {
+                        artist: "Lemon Demon",
+                        title: "Sky Is Not Blue"
+                    },
+
+                    url: "blueeeee.mp3",
+                },
+
+                {
+                    metaData: {
+                        artist: "They Might Be Giants",
+                        title: "I've Got A Fang"
+                    },
+
+                    url: "igaf.mp3",
+
+                }],
+
+                availableSkins: [
+          {
+            url: "Asuka_in_Red.wsz",
+            name: "Asuka In Red",
+          },
+          {
+            url: "Sketch_by_Ryu.wsz",
+            name: "Sketch by Ryu",
+          },
+          {
+            url: "https://archive.org/cors/winampskin_mac_os_x_1_5-aqua/mac_os_x_1_5-aqua.wsz",
+            name: "Gloss",
+          },
+          {
+            url: "https://archive.org/cors/winampskin_mac_os_x_1_5-aqua/mac_os_x_1_5-aqua.wsz",
+            name: "Winamp5 Classified… 5",
+          },
+          {
+            url: "https://archive.org/cors/winampskin_mac_os_x_1_5-aqua/mac_os_x_1_5-aqua.wsz",
+            name: "Mac OSX v1.5 (Aqua)",
+          },
+          {
+            url: "https://archive.org/cors/winampskin_mac_os_x_1_5-aqua/mac_os_x_1_5-aqua.wsz",
+            name: "Mac OSX v1.5 (Aqua)",
+          },
+          {
+            url: "https://archive.org/cors/winampskin_mac_os_x_1_5-aqua/mac_os_x_1_5-aqua.wsz",
+            name: "Mac OSX v1.5 (Aqua)",
+          },
+        ],
+
+                initialSkin: {
+                    url:
+                  // Find skins https://skins.webamp.org - download them and          host them on your website!
+                 //"Asuka_in_Red.wsz"
+                 //"Sketch_by_Ryu.wsz"
+                 //"Gloss.wsz"
+                 //"Winamp5_Classified_v5.5.wsz"
+                 "napster_community.wsz"
+                 //"m-pulse.wsz"
+                 //"The-Cherry.wsz"
+                },}).renderWhenReady(app);
+    </script>
+  </body>
+</html>

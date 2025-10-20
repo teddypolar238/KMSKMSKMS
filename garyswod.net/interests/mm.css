@@ -1,0 +1,4 @@
+body {
+background: rgb(50,67,255);
+background: linear-gradient(90deg, rgba(50,67,255,1) 0%, rgba(38,195,218,1) 100%);
+}

@@ -1,0 +1,164 @@
+/* external css wasnt working 
+                                                   emphasis on wasnt*/
+
+body {
+  background-color: lightgreen;
+  /*i missed when my website was lightGreen*/
+  background-image: url(/images/tiles/comp014.gif);
+  /*background-image: url("/images/al_6.jpg");*/
+  font-family:
+    "Day Roman",
+    Garamond,
+    Times New Roman,
+    Times,
+    serif;
+  max-width: 100%;
+  height: auto;
+  scrollbar-width: auto;
+  scrollbar-color: #fffaf0 #228b22;
+}
+
+h1 {
+  font-family: "Planet Estyle", "Slingshot", Trebuchet;
+}
+
+.thisthing {
+  height: 200px;
+  overflow: auto;
+}
+
+.blogger {
+  height: 130px;
+  overflow: auto;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  text-align: center;
+  padding: 0;
+}
+
+header {
+  color: lightgreen;
+  background-color: midnightblue;
+  text-align: center;
+}
+
+footer {
+  color: floralwhite;
+  background-color: midnightblue;
+  text-align: center;
+}
+
+main {
+  background-color: floralwhite;
+  color: midnightblue;
+  font-size: 24px;
+  margin-left: 135px;
+}
+
+section {
+  margin-top: 10px;
+  color: midnightblue;
+  margin-left: 135px;
+  background-color: floralwhite;
+}
+
+#buttons {
+  margin-top: 10px;
+}
+
+#meep {
+  display: flex;
+}
+
+/* Responsive layout - makes a one column layout instead of a two-column layout */
+@media (max-width: 800px) {
+  #meep {
+    flex-direction: column;
+  }
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: #227a22;
+}
+
+a:hover {
+  text-decoration-style: wavy;
+}
+
+a:visited {
+  color: #336600;
+}
+
+#swod {
+  max-width: 12.5%;
+  height: auto;
+  position: fixed;
+  z-index: 1;
+  padding: 0 15px;
+  right: 10px;
+  bottom: 10px;
+}
+
+marquee {
+  margin-left: 135px;
+  border-width: 1;
+  border-style: dashed;
+  border-color: midnightblue;
+  background-color: floralwhite;
+}
+
+dialog {
+  text-align: center;
+  z-index: 2;
+  position: fixed;
+  background-color: floralwhite;
+  border-style: solid;
+  border-width: 12px;
+  border-color: forestgreen;
+  border-inline-color: darkseagreen;
+}
+
+dialog h1 {
+  color: forestgreen;
+  font-family: "Day Roman";
+}
+
+/* Chrome, Edge, and Safari */
+body::-webkit-scrollbar {
+  width: 16px;
+}
+
+body::-webkit-scrollbar-track {
+  background: #228b22;
+}
+
+body::-webkit-scrollbar-thumb {
+  background-color: #fffaf0;
+  border-radius: 10px;
+  border: 3px solid #ffffff;
+}
+
+@media screen and (max-height: 450px) {
+  .sidenav {
+    padding-top: 15px;
+  }
+  .sidenav a {
+    font-size: 18px;
+  }
+}
+
+@media screen and (max-width: 450px) {
+  #swod {
+    max-width: 37.5%;
+    height: auto;
+    right: 0;
+  }
+}
