@@ -1,1 +1,2 @@
-I don't **_EVER_** wan't to go through that again bruh :(((((((
+This is the official Gary's Wod repository.
+…Ignore the name.
